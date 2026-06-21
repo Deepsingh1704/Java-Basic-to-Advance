@@ -1,3 +1,18 @@
-﻿# 02-Variables-DataTypes
+﻿# Variables and Data Types
 
-Overview: TODO
+## Topics Covered
+
+- Memory
+- Variables
+- Declaration
+- Initialization
+- Primitive Data Types
+- Data Type Sizes
+- Data Type Ranges
+- Literals
+- Overflow
+- Type Promotion
+
+## Status
+
+🚧 Completed
