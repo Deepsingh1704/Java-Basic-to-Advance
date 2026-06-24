@@ -13,7 +13,8 @@
 - Implicit Conversion
 - Explicit Conversion
 - Type Promotion
+-Difference between arithmetic and string concatenation
 
 ## Status
 
-🚧 Draft Notes (Will be updated after completing the topic)
+Completed 
